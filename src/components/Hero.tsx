@@ -56,7 +56,7 @@ export default function Hero() {
 
           <h1 className="max-w-3xl text-5xl font-bold leading-[1.05] tracking-tight text-slate-950 sm:text-6xl lg:text-7xl">
             Khalid Abdullah
-            <span className="block text-blue-600">
+            <span className="block text-slate-950">
               Al Shahrani
             </span>
           </h1>
